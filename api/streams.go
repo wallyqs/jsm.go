@@ -600,6 +600,10 @@ type StreamConfig struct {
 	AllowAtomicPublish bool `json:"allow_atomic,omitempty" yaml:"allow_atomic"`
 	// AllowMsgCounter allows a stream to use (only) counter CRDTs.
 	AllowMsgCounter bool `json:"allow_msg_counter,omitempty" yaml:"allow_msg_counter"`
+	// AllowAsyncFlush allows replicated streams to asynchronously flush to the stream, improving throughput.
+	AllowAsyncFlush bool `json:"allow_async_flush,omitempty" yaml:"allow_async_flush"`
+	// ManagesConsumers indicates if the stream manages its consumers.
+	ManagesConsumers bool `json:"managed_consumers,omitempty" yaml:"managed_consumers"`
 }
 
 // StreamConsumerLimits describes limits and defaults for consumers created on a stream
