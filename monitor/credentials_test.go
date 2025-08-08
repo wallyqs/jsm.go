@@ -17,7 +17,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/nats-io/jsm.go/monitor"
+	"github.com/wallyqs/jsm.go/monitor"
 )
 
 func TestCheckCredential(t *testing.T) {

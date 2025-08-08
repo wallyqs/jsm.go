@@ -1,8 +1,8 @@
 package advisory
 
 import (
-	"github.com/nats-io/jsm.go/api/event"
-	"github.com/nats-io/jsm.go/api/server/advisory"
+	"github.com/wallyqs/jsm.go/api/event"
+	"github.com/wallyqs/jsm.go/api/server/advisory"
 )
 
 // JSRestoreCreateAdvisoryV1 is an advisory sent after a snapshot is successfully started

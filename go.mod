@@ -1,4 +1,4 @@
-module github.com/nats-io/jsm.go
+module github.com/wallyqs/jsm.go
 
 go 1.23.6
 

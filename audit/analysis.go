@@ -22,7 +22,7 @@ import (
 	"text/template"
 	"time"
 
-	"github.com/nats-io/jsm.go/audit/archive"
+	"github.com/wallyqs/jsm.go/audit/archive"
 	"golang.org/x/exp/maps"
 )
 

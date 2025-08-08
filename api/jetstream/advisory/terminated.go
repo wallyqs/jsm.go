@@ -1,7 +1,7 @@
 package advisory
 
 import (
-	"github.com/nats-io/jsm.go/api/event"
+	"github.com/wallyqs/jsm.go/api/event"
 )
 
 // JSConsumerDeliveryTerminatedAdvisoryV1 is an advisory informing that a message was

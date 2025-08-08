@@ -1,7 +1,7 @@
 package advisory
 
 import (
-	"github.com/nats-io/jsm.go/api/event"
+	"github.com/wallyqs/jsm.go/api/event"
 )
 
 // DisconnectEventMsgV1 is sent when a new connection previously defined from a

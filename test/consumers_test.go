@@ -22,11 +22,11 @@ import (
 	"github.com/google/go-cmp/cmp"
 	"github.com/nats-io/nats-server/v2/server"
 
-	"github.com/nats-io/jsm.go/api"
+	"github.com/wallyqs/jsm.go/api"
 
 	"github.com/nats-io/nats.go"
 
-	"github.com/nats-io/jsm.go"
+	"github.com/wallyqs/jsm.go"
 )
 
 func setupConsumerTest(t *testing.T) (*server.Server, *nats.Conn, *jsm.Stream, *jsm.Manager) {

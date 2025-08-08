@@ -28,7 +28,7 @@ import (
 
 	"github.com/nats-io/nats.go"
 
-	"github.com/nats-io/jsm.go/api"
+	"github.com/wallyqs/jsm.go/api"
 )
 
 // ErrNoExprLangBuild warns that expression matching is disabled when compiling

@@ -6,7 +6,7 @@ import (
 
 	"github.com/nats-io/nats.go"
 
-	"github.com/nats-io/jsm.go/natscontext"
+	"github.com/wallyqs/jsm.go/natscontext"
 )
 
 func TestContext(t *testing.T) {

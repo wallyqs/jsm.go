@@ -3,12 +3,12 @@
 package api
 
 import (
-	jsadvisory "github.com/nats-io/jsm.go/api/jetstream/advisory"
-	jsmetric "github.com/nats-io/jsm.go/api/jetstream/metric"
-	srvadvisory "github.com/nats-io/jsm.go/api/server/advisory"
-	srvmetric "github.com/nats-io/jsm.go/api/server/metric"
-	"github.com/nats-io/jsm.go/api/server/zmonitor"
-	scfs "github.com/nats-io/jsm.go/schemas"
+	jsadvisory "github.com/wallyqs/jsm.go/api/jetstream/advisory"
+	jsmetric "github.com/wallyqs/jsm.go/api/jetstream/metric"
+	srvadvisory "github.com/wallyqs/jsm.go/api/server/advisory"
+	srvmetric "github.com/wallyqs/jsm.go/api/server/metric"
+	"github.com/wallyqs/jsm.go/api/server/zmonitor"
+	scfs "github.com/wallyqs/jsm.go/schemas"
 	"github.com/nats-io/nats.go/micro"
 )
 

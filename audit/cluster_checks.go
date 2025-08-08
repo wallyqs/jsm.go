@@ -20,8 +20,8 @@ import (
 	"strings"
 
 	"github.com/dustin/go-humanize"
-	"github.com/nats-io/jsm.go/api"
-	"github.com/nats-io/jsm.go/audit/archive"
+	"github.com/wallyqs/jsm.go/api"
+	"github.com/wallyqs/jsm.go/audit/archive"
 	"github.com/nats-io/nats-server/v2/server"
 )
 

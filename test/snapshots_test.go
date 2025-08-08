@@ -22,7 +22,7 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"github.com/nats-io/jsm.go"
+	"github.com/wallyqs/jsm.go"
 )
 
 func TestStream_Snapshot(t *testing.T) {

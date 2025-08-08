@@ -19,7 +19,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/nats-io/jsm.go/api"
+	"github.com/wallyqs/jsm.go/api"
 )
 
 type consumerMatcher func([]*Consumer) ([]*Consumer, error)

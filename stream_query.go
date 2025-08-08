@@ -19,7 +19,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/nats-io/jsm.go/api"
+	"github.com/wallyqs/jsm.go/api"
 )
 
 type streamMatcher func([]*Stream) ([]*Stream, error)

@@ -30,8 +30,8 @@ import (
 	"text/template"
 	"time"
 
-	"github.com/nats-io/jsm.go/api"
-	scfs "github.com/nats-io/jsm.go/schemas"
+	"github.com/wallyqs/jsm.go/api"
+	scfs "github.com/wallyqs/jsm.go/schemas"
 )
 
 var schemasFileTemplate = `// auto generated {{.Now}}
@@ -40,12 +40,12 @@ package api
 
 import (
 	"encoding/base64"
-	srvadvisory "github.com/nats-io/jsm.go/api/server/advisory"
-	srvmetric "github.com/nats-io/jsm.go/api/server/metric"
-	jsadvisory "github.com/nats-io/jsm.go/api/jetstream/advisory"
-    jsmetric "github.com/nats-io/jsm.go/api/jetstream/metric"
-	jsapi "github.com/nats-io/jsm.go/api/jetstream/api"
-    scfs "github.com/nats-io/jsm.go/schemas"
+	srvadvisory "github.com/wallyqs/jsm.go/api/server/advisory"
+	srvmetric "github.com/wallyqs/jsm.go/api/server/metric"
+	jsadvisory "github.com/wallyqs/jsm.go/api/jetstream/advisory"
+    jsmetric "github.com/wallyqs/jsm.go/api/jetstream/metric"
+	jsapi "github.com/wallyqs/jsm.go/api/jetstream/api"
+    scfs "github.com/wallyqs/jsm.go/schemas"
 	"github.com/nats-io/nats.go/micro"
 )
 

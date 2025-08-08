@@ -19,8 +19,8 @@ import (
 	"math/rand/v2"
 	"slices"
 
-	"github.com/nats-io/jsm.go"
-	"github.com/nats-io/jsm.go/api"
+	"github.com/wallyqs/jsm.go"
+	"github.com/wallyqs/jsm.go/api"
 	"github.com/nats-io/nats.go"
 )
 

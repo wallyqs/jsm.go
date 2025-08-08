@@ -39,7 +39,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/nats-io/jsm.go"
+	"github.com/wallyqs/jsm.go"
 	"github.com/nats-io/nats-server/v2/server/certstore"
 	"github.com/nats-io/nats.go"
 	"github.com/nats-io/nkeys"

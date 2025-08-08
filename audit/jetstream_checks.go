@@ -16,9 +16,9 @@ package audit
 import (
 	"fmt"
 
-	"github.com/nats-io/jsm.go/api"
-	"github.com/nats-io/jsm.go/audit/archive"
-	"github.com/nats-io/jsm.go/monitor"
+	"github.com/wallyqs/jsm.go/api"
+	"github.com/wallyqs/jsm.go/audit/archive"
+	"github.com/wallyqs/jsm.go/monitor"
 )
 
 func RegisterJetStreamChecks(collection *CheckCollection) error {

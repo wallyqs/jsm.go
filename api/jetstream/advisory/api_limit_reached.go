@@ -14,7 +14,7 @@
 package advisory
 
 import (
-	"github.com/nats-io/jsm.go/api/event"
+	"github.com/wallyqs/jsm.go/api/event"
 )
 
 // JSAPILimitReachedAdvisoryV1 is an advisory published when the system drops incoming

@@ -5,7 +5,7 @@ import (
 	"io"
 	"log"
 
-	"github.com/nats-io/jsm.go/api"
+	"github.com/wallyqs/jsm.go/api"
 )
 
 type logger struct {

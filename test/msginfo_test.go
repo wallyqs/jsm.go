@@ -20,7 +20,7 @@ import (
 
 	"github.com/nats-io/nats.go"
 
-	"github.com/nats-io/jsm.go"
+	"github.com/wallyqs/jsm.go"
 )
 
 func TestParseJSMsgMetadata_New(t *testing.T) {

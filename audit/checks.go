@@ -21,8 +21,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/nats-io/jsm.go/api"
-	"github.com/nats-io/jsm.go/audit/archive"
+	"github.com/wallyqs/jsm.go/api"
+	"github.com/wallyqs/jsm.go/audit/archive"
 	"golang.org/x/exp/maps"
 )
 

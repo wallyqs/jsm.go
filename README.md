@@ -1,4 +1,4 @@
-[![Go Reference](https://pkg.go.dev/badge/github.com/nats-io/jsm.go.svg)](https://pkg.go.dev/github.com/nats-io/jsm.go)
+[![Go Reference](https://pkg.go.dev/badge/github.com/wallyqs/jsm.go.svg)](https://pkg.go.dev/github.com/wallyqs/jsm.go)
 ## Overview
 
 This is a Go based library to manage and interact with JetStream.
@@ -83,7 +83,7 @@ schemaType, _ := api.SchemaTypeForMessage(m.Data)
 schema, _ := api.Schema(schemaType)
 ```
 
-Several other Schema related helpers exist to search Schemas, fine URLs and more.  See the `api` [![Reference](https://pkg.go.dev/badge/github.com/nats.io/jsm.go/api)](https://pkg.go.dev/github.com/nats-io/jsm.go/api).
+Several other Schema related helpers exist to search Schemas, fine URLs and more.  See the `api` [![Reference](https://pkg.go.dev/badge/github.com/nats.io/jsm.go/api)](https://pkg.go.dev/github.com/wallyqs/jsm.go/api).
 
 ### Parsing Message Content
 

@@ -19,7 +19,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/nats-io/jsm.go"
+	"github.com/wallyqs/jsm.go"
 )
 
 func TestPager(t *testing.T) {

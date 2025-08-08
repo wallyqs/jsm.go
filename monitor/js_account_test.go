@@ -16,8 +16,8 @@ package monitor_test
 import (
 	"testing"
 
-	"github.com/nats-io/jsm.go/api"
-	"github.com/nats-io/jsm.go/monitor"
+	"github.com/wallyqs/jsm.go/api"
+	"github.com/wallyqs/jsm.go/monitor"
 )
 
 func TestCheckAccountInfo(t *testing.T) {

@@ -1,6 +1,6 @@
 package advisory
 
-import "github.com/nats-io/jsm.go/api/event"
+import "github.com/wallyqs/jsm.go/api/event"
 
 // JSConsumerGroupPinnedAdvisoryV1 is an advisory published when a consumer pinned_client grouped consumer pins a client
 //
