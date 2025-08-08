@@ -41,7 +41,7 @@ import (
 
 	"github.com/wallyqs/jsm.go"
 	"github.com/nats-io/nats-server/v2/server/certstore"
-	"github.com/nats-io/nats.go"
+	"github.com/wallyqs/nats.go"
 	"github.com/nats-io/nkeys"
 )
 

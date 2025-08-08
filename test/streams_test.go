@@ -25,7 +25,7 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/nats-io/nats-server/v2/server"
-	"github.com/nats-io/nats.go"
+	"github.com/wallyqs/nats.go"
 
 	"github.com/wallyqs/jsm.go"
 	"github.com/wallyqs/jsm.go/api"

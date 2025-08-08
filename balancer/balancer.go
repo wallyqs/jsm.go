@@ -21,7 +21,7 @@ import (
 
 	"github.com/wallyqs/jsm.go"
 	"github.com/wallyqs/jsm.go/api"
-	"github.com/nats-io/nats.go"
+	"github.com/wallyqs/nats.go"
 )
 
 // Balancer is used to redistribute stream and consumer leaders in a cluster.

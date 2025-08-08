@@ -17,7 +17,7 @@ import (
 	"net"
 	"net/url"
 
-	"github.com/nats-io/nats.go"
+	"github.com/wallyqs/nats.go"
 	"golang.org/x/net/proxy"
 )
 

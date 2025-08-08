@@ -17,7 +17,7 @@ import (
 	"regexp"
 	"time"
 
-	"github.com/nats-io/nats.go"
+	"github.com/wallyqs/nats.go"
 )
 
 type CheckRequestOptions struct {

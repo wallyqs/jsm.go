@@ -22,7 +22,7 @@ import (
 	"github.com/google/go-cmp/cmp"
 	"github.com/wallyqs/jsm.go/monitor"
 	"github.com/nats-io/nats-server/v2/server"
-	"github.com/nats-io/nats.go"
+	"github.com/wallyqs/nats.go"
 )
 
 func checkErr(t *testing.T, err error, format string, a ...any) {

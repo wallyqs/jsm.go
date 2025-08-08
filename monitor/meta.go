@@ -19,7 +19,7 @@ import (
 	"time"
 
 	"github.com/nats-io/nats-server/v2/server"
-	"github.com/nats-io/nats.go"
+	"github.com/wallyqs/nats.go"
 )
 
 type CheckJetstreamMetaOptions struct {

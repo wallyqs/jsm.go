@@ -46,7 +46,7 @@ import (
     jsmetric "github.com/wallyqs/jsm.go/api/jetstream/metric"
 	jsapi "github.com/wallyqs/jsm.go/api/jetstream/api"
     scfs "github.com/wallyqs/jsm.go/schemas"
-	"github.com/nats-io/nats.go/micro"
+	"github.com/wallyqs/nats.go/micro"
 )
 
 var schemaTypes = map[string]func() any {

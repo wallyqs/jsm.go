@@ -9,7 +9,7 @@ import (
 	srvmetric "github.com/wallyqs/jsm.go/api/server/metric"
 	"github.com/wallyqs/jsm.go/api/server/zmonitor"
 	scfs "github.com/wallyqs/jsm.go/schemas"
-	"github.com/nats-io/nats.go/micro"
+	"github.com/wallyqs/nats.go/micro"
 )
 
 var schemaTypes = map[string]func() any{

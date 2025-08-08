@@ -19,7 +19,7 @@ import (
 
 	"github.com/wallyqs/jsm.go"
 	natsd "github.com/nats-io/nats-server/v2/server"
-	"github.com/nats-io/nats.go"
+	"github.com/wallyqs/nats.go"
 )
 
 func checkConsumerQueryMatched(t *testing.T, s *jsm.Stream, expect int, opts ...jsm.ConsumerQueryOpt) {

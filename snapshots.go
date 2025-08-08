@@ -31,7 +31,7 @@ import (
 	"github.com/dustin/go-humanize"
 
 	"github.com/klauspost/compress/s2"
-	"github.com/nats-io/nats.go"
+	"github.com/wallyqs/nats.go"
 
 	"github.com/wallyqs/jsm.go/api"
 )

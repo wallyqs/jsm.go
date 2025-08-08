@@ -20,7 +20,7 @@ import (
 	"github.com/wallyqs/jsm.go"
 	"github.com/wallyqs/jsm.go/api"
 	natsd "github.com/nats-io/nats-server/v2/server"
-	"github.com/nats-io/nats.go"
+	"github.com/wallyqs/nats.go"
 )
 
 func checkStreamQueryMatched(t *testing.T, mgr *jsm.Manager, expect int, opts ...jsm.StreamQueryOpt) {

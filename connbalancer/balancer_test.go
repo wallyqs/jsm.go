@@ -23,7 +23,7 @@ import (
 
 	"github.com/wallyqs/jsm.go/api"
 	"github.com/nats-io/nats-server/v2/server"
-	"github.com/nats-io/nats.go"
+	"github.com/wallyqs/nats.go"
 )
 
 func TestSubjectInterest(t *testing.T) {
